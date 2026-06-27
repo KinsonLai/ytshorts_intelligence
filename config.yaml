@@ -1,0 +1,23 @@
+youtube:
+  api_key: ${YOUTUBE_API_KEY}
+  search:
+    query: "minecraft"
+    max_results: 20
+    order: "viewCount"
+  max_comments: 30
+
+deepseek:
+  api_key: ${DEEPSEEK_API_KEY}
+  base_url: "https://api.deepseek.com"
+  model: "deepseek-v4-flash"
+  max_tokens: 4000
+  temperature: 0.7
+
+content_extraction:
+  output_dir: "./output"
+  max_frames_per_video: 5
+
+upload:
+  privacy: "public"
+  category: "20"
+  client_secrets_file: "client_secrets.json"
